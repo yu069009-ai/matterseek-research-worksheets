@@ -1,0 +1,42 @@
+# MatterSeek — Materials Research Access
+
+MatterSeek is a materials research platform developed by Yuyao Technology. Its product documentation describes forward property prediction and inverse materials design for inorganic materials.
+
+## Official links
+
+| Resource | URL |
+|---|---|
+| International website | https://www.yuyaomatterseek.net/ |
+| Current Hugging Face application Space | https://huggingface.co/spaces/YuyaoTechnology/MatterSeek |
+| Product/model documentation | https://huggingface.co/YuyaoTechnology/MatterSeek-New-Materials-Reverse-Design |
+
+Check current access and trial conditions in your official MatterSeek account.
+
+## Research workflows
+
+**Forward prediction:** start with a defined composition and compare returned property estimates with the research targets you specify.
+
+**Inverse design:** start with target properties, examine the candidates returned by the official product, and plan independent computational or experimental validation.
+
+The accompanying worksheets help prepare inputs and document manually exported outputs. They do not call a MatterSeek API or generate predictions.
+
+## Research worksheets
+
+| Worksheet | What it does |
+|---|---|
+| [Forward research worksheet](notebooks/forward_research_worksheet.ipynb) | Prepare composition and property-target records; compare real, user-supplied outputs with target intervals. |
+| [Inverse research worksheet](notebooks/inverse_research_worksheet.ipynb) | Prepare targets and constraints; register real candidate materials and their source records. |
+
+Open either notebook in Jupyter or import it into Kaggle with a Python kernel. Run the cells in order. They need no accelerator, Internet access, API credentials or external dataset. Generated research records are written to the relative `outputs/` directory.
+
+The included inputs are illustrative examples. The result templates are blank until you add actual results obtained from the official product. Keep those original outputs and your independent validation evidence with your own research records.
+
+## What this repository contains
+
+- An overview and verified official access links.
+- Optional research worksheets for preparing inputs and maintaining an experiment log.
+- No MatterSeek core model weights, proprietary implementation, or API credentials.
+
+The capabilities above are described by the developer; this repository is not an independent benchmark or accuracy certification. Do not treat unvalidated predictions as established measurements.
+
+This repository provides research worksheets and access information. Model inference and account entitlements remain part of the official MatterSeek service.
