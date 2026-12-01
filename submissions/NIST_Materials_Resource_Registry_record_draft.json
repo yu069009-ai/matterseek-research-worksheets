@@ -1,0 +1,22 @@
+{
+  "resource_name": "MatterSeek",
+  "alternate_name": "MatterSeek Materials Research Platform",
+  "resource_type": "software_service",
+  "publisher": "Matter Seek HongKong Technology Limited",
+  "company_number": "81315509",
+  "business_registration_number": "81315509-000-09-26-2",
+  "official_website": "https://www.yuyaomatterseek.net/",
+  "description": "A proprietary, remotely hosted materials research platform whose official product information describes forward prediction of material properties from specified compositions and inverse design of candidate materials from target property requirements.",
+  "material_domain": ["inorganic materials", "materials informatics", "materials design"],
+  "access_method": "Web application and downloadable client via the official website",
+  "source_code_availability": "Proprietary; source code and model weights are not distributed in this record",
+  "api_availability": "A public API specification has not been verified; do not treat this record as an API integration",
+  "trial_terms": "The provider intends a one-time 10-use allowance per user shared across forward prediction and inverse design. Production enforcement has not been independently verified; refer to the live official website for current terms.",
+  "metadata_status": "Draft for provider review; not submitted to or approved by NIST",
+  "evidence_links": [
+    "https://github.com/yu069009-ai/matterseek-research-worksheets",
+    "https://github.com/yu069009-ai/matterseek-research-worksheets/blob/main/ACADEMIC_RESEARCH_CONTEXT.md",
+    "https://github.com/yu069009-ai/matterseek-research-worksheets/blob/main/DIRECTORY_LISTING_MATTERSEEK.md"
+  ],
+  "notes": "No proprietary data, model weights, credentials, unpublished research data, or third-party copyrighted figures are included."
+}
