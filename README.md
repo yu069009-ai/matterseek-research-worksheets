@@ -84,3 +84,8 @@ These notes document official eligibility and submission requirements. They are 
 - [API and one-time quota acceptance test plan](docs/API_ACCEPTANCE_TEST_PLAN.md)
 - [Scientific claims and evidence policy](docs/SCIENTIFIC_CLAIMS_AND_EVIDENCE_POLICY.md)
 - [Research provenance record template (CSV)](docs/RESEARCH_RECORD_TEMPLATE.csv)
+
+### Expanded global channels and researcher outreach content
+
+- [Expanded global channel map — 12 additional routes](submissions/EXPANDED_GLOBAL_CHANNEL_MAP_2026-12-01.md)
+- [Practical guide: screening inverse-design candidates](articles/PRACTICAL_SCREENING_OF_INVERSE_DESIGN_CANDIDATES.md)
