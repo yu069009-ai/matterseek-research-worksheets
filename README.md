@@ -40,3 +40,16 @@ The included inputs are illustrative examples. The result templates are blank un
 The capabilities above are described by the developer; this repository is not an independent benchmark or accuracy certification. Do not treat unvalidated predictions as established measurements.
 
 This repository provides research worksheets and access information. Model inference and account entitlements remain part of the official MatterSeek service.
+
+
+## Additional directory and community submission materials
+
+The following documents are provider-prepared drafts or assessments for third-party review. They are **not** evidence of acceptance or listing by those platforms:
+
+- [NIST Materials Resource Registry metadata draft](submissions/NIST_Materials_Resource_Registry_record_draft.json)
+- [Mat3ra Digital Materials R&D Directory entry draft](submissions/Mat3ra_directory_entry_draft.md)
+- [TMS Marketplace listing draft](submissions/TMS_Marketplace_listing_draft.md)
+- [La Trobe CMSS Hub contributor resource draft](submissions/CMSS_Hub_contributor_resource_draft.md)
+- [Materials Data Facility dataset submission assessment](submissions/MDF_dataset_submission_assessment.md)
+
+Before any third-party submission, confirm provider authorization, software/IP rights, platform eligibility, pricing, and content permissions. The MatterSeek service remains hosted on the official website; this repository does not contain its inference engine or model weights.
