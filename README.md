@@ -67,3 +67,13 @@ Localized product and research-workflow descriptions are available for directory
 - [Português (Brasil)](directory/README.pt-BR.md)
 - [한국어](directory/README.ko.md)
 - [Research workflow FAQ](directory/RESEARCH_WORKFLOW_FAQ.md)
+
+### Platform-specific readiness notes
+
+These notes document official eligibility and submission requirements. They are not third-party submissions or acceptance records:
+
+- [Materials Cloud ARCHIVE readiness](submissions/MATERIALS_CLOUD_ARCHIVE_READINESS.md)
+- [Materials Data Facility readiness](submissions/MATERIALS_DATA_FACILITY_READINESS.md)
+- [NIMS Materials Data Repository eligibility](submissions/NIMS_MATERIALS_DATA_REPOSITORY_READINESS.md)
+- [Mat3ra directory fit](submissions/MAT3RA_DIRECTORY_READINESS.md)
+- [NIST Materials Resource Registry fit](submissions/NIST_MATERIALS_RESOURCE_REGISTRY_FIT.md)
