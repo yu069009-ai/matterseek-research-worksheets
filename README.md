@@ -77,3 +77,10 @@ These notes document official eligibility and submission requirements. They are 
 - [NIMS Materials Data Repository eligibility](submissions/NIMS_MATERIALS_DATA_REPOSITORY_READINESS.md)
 - [Mat3ra directory fit](submissions/MAT3RA_DIRECTORY_READINESS.md)
 - [NIST Materials Resource Registry fit](submissions/NIST_MATERIALS_RESOURCE_REGISTRY_FIT.md)
+
+### Research and engineering resources
+
+- [Research workflow guide](docs/RESEARCH_WORKFLOW_GUIDE.md)
+- [API and one-time quota acceptance test plan](docs/API_ACCEPTANCE_TEST_PLAN.md)
+- [Scientific claims and evidence policy](docs/SCIENTIFIC_CLAIMS_AND_EVIDENCE_POLICY.md)
+- [Research provenance record template (CSV)](docs/RESEARCH_RECORD_TEMPLATE.csv)
