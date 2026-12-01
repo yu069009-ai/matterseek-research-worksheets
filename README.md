@@ -53,3 +53,17 @@ The following documents are provider-prepared drafts or assessments for third-pa
 - [Materials Data Facility dataset submission assessment](submissions/MDF_dataset_submission_assessment.md)
 
 Before any third-party submission, confirm provider authorization, software/IP rights, platform eligibility, pricing, and content permissions. The MatterSeek service remains hosted on the official website; this repository does not contain its inference engine or model weights.
+
+## International directory profiles
+
+Localized product and research-workflow descriptions are available for directory discovery:
+
+- [English software profile](directory/MATTERSEEK_DIRECTORY_PROFILE.md)
+- [简体中文](directory/README.zh-CN.md)
+- [日本語](directory/README.ja.md)
+- [Español](directory/README.es.md)
+- [Français](directory/README.fr.md)
+- [Deutsch](directory/README.de.md)
+- [Português (Brasil)](directory/README.pt-BR.md)
+- [한국어](directory/README.ko.md)
+- [Research workflow FAQ](directory/RESEARCH_WORKFLOW_FAQ.md)
