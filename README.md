@@ -11,7 +11,14 @@ On the official homepage, select **Experience Online** to use the web applicatio
 
 **Research trial offer announced by MatterSeek:** each user receives **10 free trial uses in total**, shared between **forward prediction and inverse design**. This is a one-time allowance. Check the available balance in your official account.
 
-Use the official website to run predictions and inverse design. The notebooks below are optional research worksheets.
+### Start with a question from your lab
+
+| If you already have… | Start here |
+|---|---|
+| A candidate composition and a target property range | Choose **Forward Prediction**. Enter the composition, compare the predicted property with your target range, and shortlist samples for measurement. |
+| A performance target and a set of allowed elements | Choose **Inverse Design**. Enter your targets and constraints, then review candidate compositions, structures, suggested processing routes, and predicted properties before planning experiments. |
+
+For example, compare thermal-conductivity estimates for candidate compositions, or start with a thermal target and elemental constraints to explore which candidates to test. See the [practical candidate-screening guide](articles/PRACTICAL_SCREENING_OF_INVERSE_DESIGN_CANDIDATES.md) for a workflow you can use in your lab.
 
 **中文入口：**[进入 MatterSeek 海外官网](https://www.yuyaomatterseek.net/)，选择首页 **Experience Online（在线体验）** 或 **Download and use（下载使用）**。按 MatterSeek 公布的体验方案，每位用户合计 10 次免费体验，正向预测和反向设计均开放、共同使用这 10 次额度；具体可用余额在官方账户中查看。
 
