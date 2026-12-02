@@ -2,6 +2,19 @@
 
 MatterSeek is a materials research platform developed by Yuyao Technology. Its product documentation describes forward property prediction and inverse materials design for inorganic materials.
 
+
+## Try MatterSeek online
+
+### [Open the official MatterSeek website →](https://www.yuyaomatterseek.net/)
+
+On the official homepage, select **Experience Online** to use the web application, or **Download and use** to access the app download. Sign in through the official site and choose forward prediction or inverse design.
+
+**Research trial offer announced by MatterSeek:** each user receives **10 free trial uses in total**, shared between **forward prediction and inverse design**. This is a one-time allowance. Check the available balance in your official account.
+
+Use the official website to run predictions and inverse design. The notebooks below are optional research worksheets.
+
+**中文入口：**[进入 MatterSeek 海外官网](https://www.yuyaomatterseek.net/)，选择首页 **Experience Online（在线体验）** 或 **Download and use（下载使用）**。按 MatterSeek 公布的体验方案，每位用户合计 10 次免费体验，正向预测和反向设计均开放、共同使用这 10 次额度；具体可用余额在官方账户中查看。
+
 ## Official links
 
 | Resource | URL |
